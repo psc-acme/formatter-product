@@ -1,0 +1,42 @@
+{
+    "name": "psc-acme/formatter-product",
+    "description": "Package formatter-product for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\FormatterProduct\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "symfony/messenger": "^7.0",
+        "monolog/monolog": "^3.2.0",
+        "symfony/string": "^7.0",
+        "league/csv": "^9.0",
+        "illuminate/database": "^11.0",
+        "symfony/filesystem": "^7.0"
+    },
+    "require-dev": {
+        "rector/rector": "^1.0",
+        "friendsofphp/php-cs-fixer": "^3.0",
+        "phpstan/phpstan": "^1.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
